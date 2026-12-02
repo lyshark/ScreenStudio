@@ -6,8 +6,6 @@
 
 <img width="1280" height="764" alt="home" src="https://github.com/user-attachments/assets/b8107c32-3731-4a4c-8b2b-6c27be93626e" />
 
-<img width="1200" height="630" alt="og-cover" src="https://github.com/user-attachments/assets/1583dc3b-ffca-4cc1-9a1d-51a90855711c" />
-
 <img width="1280" height="764" alt="record" src="https://github.com/user-attachments/assets/f6b5f10a-830c-42b3-8fbd-39d4f4874c06" />
 
 <img width="1280" height="764" alt="record-window" src="https://github.com/user-attachments/assets/1df32eea-aa3f-452c-9d35-334819ff0f64" />
