@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ScreenStudio 截录工坊｜免费截图录屏软件下载 · Windows 本地工具</title>
+<meta name="description" content="ScreenStudio 截录工坊是永久免费的 Windows 截图与录屏工具：支持全屏 / 区域 / 窗口录制、截图标注、离线 OCR、图片美化与视频处理，全部在本机完成，无需登录。">
+<meta name="keywords" content="ScreenStudio,截录工坊,截图工具,录屏软件,屏幕录制,免费录屏软件,Windows 截图工具,截图标注,离线 OCR,本地录屏,视频工坊">
+<meta name="author" content="RuiWang">
+<meta name="copyright" content="LYSHARK">
+<meta name="application-name" content="ScreenStudio">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="googlebot" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#f7f9fd">
+<link rel="canonical" href="https://screen.lyshark.com/">
+<link rel="alternate" hreflang="zh-CN" href="https://screen.lyshark.com/">
+<link rel="alternate" hreflang="x-default" href="https://screen.lyshark.com/">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Cg fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M8 12V9a1 1 0 0 1 1-1h3M20 8h3a1 1 0 0 1 1 1v3M24 20v3a1 1 0 0 1-1 1h-3M12 24H9a1 1 0 0 1-1-1v-3'/%3E%3Ccircle cx='16' cy='16' r='4'/%3E%3C/g%3E%3C/svg%3E">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ScreenStudio 截录工坊">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="ScreenStudio 截录工坊｜免费截图录屏软件下载 · Windows 本地工具">
+<meta property="og:description" content="永久免费的 Windows 截图与录屏工具：全屏 / 区域 / 窗口录制、截图标注、离线 OCR、图片美化与视频处理，全部在本机完成。">
+<meta property="og:url" content="https://screen.lyshark.com/">
+<meta property="og:image" content="https://screen.lyshark.com/assets/og-cover.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ScreenStudio 截录工坊：永久免费的 Windows 截图与录屏工具">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ScreenStudio 截录工坊｜免费截图录屏软件下载">
+<meta name="twitter:description" content="永久免费的 Windows 截图与录屏工具：三种录制目标、截图标注、离线 OCR、图片美化，全部本机完成。">
+<meta name="twitter:image" content="https://screen.lyshark.com/assets/og-cover.png">
+
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/manrope-latin.woff2" crossorigin>
+<link rel="preload" as="image" href="assets/record.png" fetchpriority="high">
+<link rel="preload" as="image" href="assets/og-cover.png" media="print">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://screen.lyshark.com/#website",
+      "url": "https://screen.lyshark.com/",
+      "name": "ScreenStudio 截录工坊",
+      "alternateName": "ScreenStudio",
+      "description": "永久免费的 Windows 截图与录屏工具，支持全屏 / 区域 / 窗口录制、截图标注、离线 OCR、图片美化与视频处理。",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://screen.lyshark.com/#org" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://screen.lyshark.com/#org",
+      "name": "LYSHARK",
+      "brand": { "@type": "Brand", "name": "ScreenStudio" },
+      "founder": { "@type": "Person", "name": "RuiWang", "alternateName": "王瑞" },
+      "sameAs": ["https://github.com/lyshark/ScreenStudio"]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://screen.lyshark.com/#software",
+      "name": "ScreenStudio 截录工坊",
+      "alternateName": "ScreenStudio",
+      "applicationCategory": "MultimediaApplication",
+      "applicationSubCategory": "屏幕截图与录屏",
+      "operatingSystem": "Windows 10, Windows 11",
+      "softwareVersion": "1.2",
+      "inLanguage": "zh-CN",
+      "description": "ScreenStudio 截录工坊是一款永久免费的 Windows 截图与录屏工具：支持全屏、指定区域、指定窗口三种录制目标，支持截图标注、离线 OCR、图片美化与视频处理，全部在本机完成，无需登录。",
+      "url": "https://screen.lyshark.com/",
+      "downloadUrl": "https://github.com/lyshark/ScreenStudio/releases",
+      "sameAs": ["https://github.com/lyshark/ScreenStudio"],
+      "screenshot": [
+        "assets/record.png",
+        "assets/capture.png",
+        "assets/tools.png"
+      ],
+      "featureList": [
+        "全屏 / 指定区域 / 指定窗口三种录屏目标",
+        "区域、全屏、窗口截图与标注编辑",
+        "离线 OCR 图片转文字",
+        "图片美化、圆角阴影与水印",
+        "视频压缩、转 GIF、裁剪与提取音频",
+        "全局快捷键与托盘常驻"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "CNY",
+        "availability": "https://schema.org/InStock"
+      },
+      "author": { "@type": "Person", "name": "RuiWang", "alternateName": "王瑞" },
+      "publisher": { "@id": "https://screen.lyshark.com/#org" },
+      "dateModified": "2026-12-02"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://screen.lyshark.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "ScreenStudio 真的永久免费吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "是。当前版本 v1.2 在“关于”页标注“授权方式：永久免费”，没有订阅、内购或登录要求。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "支持哪些 Windows 版本？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "支持 Windows 10 和 Windows 11；程序为 32 位，可在 64 位系统上正常运行。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "截图和录屏会上传到云端吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不会。截图、录屏、OCR 与图片处理都在本机完成，文件只写入你设置的输出目录，不经过服务器。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "录屏支持哪些录制目标和格式？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "支持全屏、指定区域、指定窗口三种目标，可导出 MP4、AVI、GIF 和独立 EXE 视频，声音可选麦克风、系统声音或混录。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- ===== 顶部导航 ===== -->
+<header class="site-header" id="siteHeader">
+  <div class="nav-wrap">
+    <a class="brand" href="#top" aria-label="ScreenStudio 截录工坊">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4 8.5V5.5C4 4.67 4.67 4 5.5 4h3M15.5 4h3c.83 0 1.5.67 1.5 1.5v3M20 15.5v3c0 .83-.67 1.5-1.5 1.5h-3M8.5 20h-3C4.67 20 4 19.33 4 18.5v-3" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+          <circle cx="12" cy="12" r="3.1" stroke="#fff" stroke-width="1.8"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <strong>ScreenStudio</strong>
+        <em>截录工坊</em>
+      </span>
+    </a>
+
+    <nav class="nav-links" aria-label="主导航">
+      <a href="#workbench"><span>工作台</span></a>
+      <a href="#record"><span>录屏</span></a>
+      <a href="#capture"><span>截图与标注</span></a>
+      <a href="#tools"><span>工具箱</span></a>
+      <a href="#faq"><span>常见问题</span></a>
+      <a href="#about"><span>关于</span></a>
+    </nav>
+
+    <div class="nav-actions">
+      <span class="ver-pill"><i aria-hidden="true"></i><span>v1.2</span></span>
+      <a class="btn btn-soft btn-sm" href="https://github.com/lyshark/ScreenStudio/releases" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5v10.5"/><path d="m7.5 10 4.5 4.5 4.5-4.5"/><path d="M4.5 19h15"/></svg>
+        <span>立即下载</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="mobileMenu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#workbench"><span>工作台</span><span>01</span></a>
+    <a href="#record"><span>录屏</span><span>02</span></a>
+    <a href="#capture"><span>截图与标注</span><span>03</span></a>
+    <a href="#tools"><span>工具箱</span><span>04</span></a>
+    <a href="#faq"><span>常见问题</span><span>05</span></a>
+    <a href="#about"><span>关于</span><span>06</span></a>
+  </div>
+  <span class="scroll-progress" id="scrollProgress" aria-hidden="true"></span>
+</header>
+
+<main id="top">
+
+  <!-- ===== Hero ===== -->
+  <section class="hero">
+    <div class="hero-aurora" aria-hidden="true">
+      <span class="aurora-1"></span>
+      <span class="aurora-2"></span>
+      <span class="aurora-3"></span>
+    </div>
+    <div class="hero-spotlight" aria-hidden="true"></div>
+    <div class="container">
+      <div class="hero-copy">
+        <span class="eyebrow reveal"><span class="dot" aria-hidden="true"></span><span>本地优先 · Windows 截录工具</span></span>
+        <h1 class="reveal d1">截得清楚，<span class="grad">录得顺畅</span></h1>
+        <p class="lead reveal d2">截图、录屏、标注与常用小工具，收进一个干净的桌面工作台。三种录制目标、离线文字识别、图片美化，全部在本机完成，不联网也能用。</p>
+        <div class="hero-actions reveal d2">
+          <a class="btn btn-primary" href="#record">
+            <span>查看功能</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-soft" href="https://github.com/lyshark/ScreenStudio/releases" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5v10.5"/><path d="m7.5 10 4.5 4.5 4.5-4.5"/><path d="M4.5 19h15"/></svg>
+            <span>立即下载</span>
+          </a>
+        </div>
+        <div class="hero-meta reveal d2">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg>永久免费</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg>无需登录</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg>Windows 10 / 11</span>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal d2">
+        <div class="shot-frame hero-shot">
+          <img src="assets/record.png" alt="ScreenStudio 录屏设置页真实截图，包含录制范围、录制目标、声音来源与画质设置" width="2560" height="1528" fetchpriority="high" decoding="async">
+        </div>
+        <div class="float-card float-a">
+          <span class="fc-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="12" rx="2"/><path d="M8 20h8M12 17v3"/></svg>
+          </span>
+          <span class="fc-text"><strong>三种录制目标</strong><span>全屏 / 指定区域 / 指定窗口</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 数据条 ===== -->
+  <div class="stat-strip">
+    <div class="container">
+      <div class="stat-bar reveal">
+        <div class="stat">
+          <span class="stat-num"><span class="num" data-count="100">100</span><em>%</em></span>
+          <span class="stat-label">本机处理，不上传</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num"><span class="num" data-count="3">3</span></span>
+          <span class="stat-label">录制目标：全屏 / 区域 / 窗口</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num"><span class="num" data-count="6">6</span></span>
+          <span class="stat-label">截图之外的效率小工具</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">免费</span>
+          <span class="stat-label">永久授权，无订阅</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== 工作台 ===== -->
+  <section class="section" id="workbench">
+    <div class="container workbench">
+      <div class="feature-media reveal">
+        <span class="shot-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 5h16v11H4zM8 20h8M12 16v4"/></svg>
+          <span>首页 · 本地概览</span>
+        </span>
+        <div class="shot-frame">
+          <img src="assets/home.png" alt="ScreenStudio 首页真实截图，展示截图、录屏入口与本地历史概览" width="2560" height="1528" loading="lazy" decoding="async">
+        </div>
+        <p class="shot-cap"><span><span class="live" aria-hidden="true"></span>真实界面截图 · 首页</span><span class="zoom-hint">点击放大</span></p>
+      </div>
+
+      <div class="feature-copy reveal d1">
+        <span class="section-tag">工作台 · WORKSPACE</span>
+        <h2>一个窗口，收好截图与录屏</h2>
+        <p>首页把区域截图、全屏截图、窗口截图和屏幕录制放在同一屏。最近记录、累计数量与今日新增都来自本机目录，打开就能接着干活。</p>
+        <ul class="check-list">
+          <li>
+            <span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></span>
+            <span class="li-text"><b>本地历史</b>：截图与录像按时间归档，最近文件一键打开或定位。</span>
+          </li>
+          <li>
+            <span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></span>
+            <span class="li-text"><b>深色 / 浅色主题</b>：跟随使用场景切换，长时间使用也不刺眼。</span>
+          </li>
+          <li>
+            <span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></span>
+            <span class="li-text"><b>托盘常驻</b>：关闭窗口最小化到托盘，全局快捷键随时唤起。</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 录屏 ===== -->
+  <section class="section" id="record">
+    <div class="container feature reverse">
+      <div class="feature-copy reveal">
+        <span class="section-tag">录屏 · RECORD</span>
+        <h2>选好目标，按下录制，<br class="br-wide">剩下的交给它</h2>
+        <p>全屏、指定区域、指定窗口三种录制范围，设定后自动记住。窗口被拖动时，录制画面会跟着窗口位置走，不用重新框选。</p>
+        <ul class="check-list">
+          <li>
+            <span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></span>
+            <span class="li-text"><b>录制目标可记忆</b>：全屏、区域坐标、窗口标题都会保存，下次直接开录。</span>
+          </li>
+          <li>
+            <span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></span>
+            <span class="li-text"><b>麦克风 + 系统声音</b>：支持混录、单独录制或静音，系统声音直接采集扬声器回环。</span>
+          </li>
+          <li>
+            <span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></span>
+            <span class="li-text"><b>MP4 / AVI / GIF / EXE</b>：常规视频直接分享，也能导出双击即播的独立 EXE 视频。</span>
+          </li>
+          <li>
+            <span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></span>
+            <span class="li-text"><b>录制中可暂停</b>：倒计时、最长时长、鼠标指针与画质帧率都能按需设置。</span>
+          </li>
+        </ul>
+        <div class="mini-specs">
+          <div class="mini-spec"><span class="k">帧率</span><span class="v">30 / 60 fps</span></div>
+          <div class="mini-spec"><span class="k">画质</span><span class="v">可调 1 – 100</span></div>
+          <div class="mini-spec"><span class="k">快捷键</span><span class="v">Ctrl + Alt + R</span></div>
+        </div>
+      </div>
+
+      <div class="feature-media reveal d1">
+        <span class="shot-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3"/></svg>
+          <span>指定窗口录制</span>
+        </span>
+        <div class="shot-frame">
+          <img src="assets/record-window.png" alt="ScreenStudio 录屏页真实截图，录制范围选择指定窗口，并显示选择窗口按钮" width="2560" height="1528" loading="lazy" decoding="async">
+        </div>
+        <p class="shot-cap"><span><span class="live" aria-hidden="true"></span>真实界面截图 · 指定窗口</span><span class="zoom-hint">点击放大</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 截图与标注 ===== -->
+  <section class="section" id="capture">
+    <div class="container feature">
+      <div class="feature-copy reveal">
+        <span class="section-tag">截图 · CAPTURE</span>
+        <h2>截下来，顺手标好再贴出去</h2>
+        <p>区域、全屏、窗口三种截图方式各配一个全局快捷键。截完可直接进入标注编辑器，加箭头、文字、马赛克，也可以复制到剪贴板或贴图到桌面。</p>
+        <ul class="check-list">
+          <li>
+            <span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></span>
+            <span class="li-text"><b>三种截图方式</b>：区域框选、全屏抓取、点选窗口自动裁掉阴影与圆角。</span>
+          </li>
+          <li>
+            <span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></span>
+            <span class="li-text"><b>截图后动作可选</b>：进入编辑器、复制到剪贴板、直接保存或贴图，按习惯固定。</span>
+          </li>
+          <li>
+            <span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></span>
+            <span class="li-text"><b>PNG / JPG / BMP</b>：无损或轻量按需选择，JPG 可单独调画质。</span>
+          </li>
+          <li>
+            <span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></span>
+            <span class="li-text"><b>延时截图与鼠标指针</b>：需要展开菜单或保留指针时，提前设定即可。</span>
+          </li>
+        </ul>
+        <div class="mini-specs">
+          <div class="mini-spec"><span class="k">区域截图</span><span class="v">Ctrl + Alt + A</span></div>
+          <div class="mini-spec"><span class="k">全屏截图</span><span class="v">Ctrl + Alt + F</span></div>
+          <div class="mini-spec"><span class="k">窗口截图</span><span class="v">Ctrl + Alt + W</span></div>
+        </div>
+      </div>
+
+      <div class="feature-media reveal d1">
+        <span class="shot-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 8V5h3M17 5h3v3M20 16v3h-3M7 19H4v-3"/><rect x="8" y="8" width="8" height="8" rx="1"/></svg>
+          <span>截图设置</span>
+        </span>
+        <div class="shot-frame">
+          <img src="assets/capture.png" alt="ScreenStudio 截图页真实截图，展示图片格式、延时截图、截图后动作与快捷键" width="2560" height="1528" loading="lazy" decoding="async">
+        </div>
+        <p class="shot-cap"><span><span class="live" aria-hidden="true"></span>真实界面截图 · 截图页</span><span class="zoom-hint">点击放大</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 工具箱 ===== -->
+  <section class="section tools-section" id="tools">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="section-tag">工具箱 · TOOLKIT</span>
+        <h2>截图之外的六件小工具，<br class="br-wide">也都放在本机</h2>
+        <p>取色、量尺寸、拼长图、识别文字、给图片加背景、处理视频，不用再为一次性需求装一堆软件。</p>
+      </div>
+
+      <div class="tools-shot reveal d1">
+        <div class="shot-frame">
+          <img src="assets/tools.png" alt="ScreenStudio 工具箱页真实截图，展示取色器、屏幕标尺、滚动长截图、图片转文字、图片美化与视频工坊" width="2560" height="1528" loading="lazy" decoding="async">
+        </div>
+        <p class="shot-cap"><span><span class="live" aria-hidden="true"></span>真实界面截图 · 工具箱</span><span class="zoom-hint">点击放大</span></p>
+      </div>
+
+      <div class="tool-grid">
+        <article class="tool-card reveal">
+          <span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14.5 4.5 5 5M4 20l4.5-1 9.9-9.9a2.1 2.1 0 0 0-3-3L5.5 16 4 20Z"/><path d="M14 6.5 17.5 10"/></svg></span>
+          <div class="tool-body">
+            <h3>取色器</h3>
+            <p>放大镜精确取色，复制 HEX / RGB / HSL，做界面配色不用来回换算。</p>
+          </div>
+        </article>
+        <article class="tool-card reveal d1">
+          <span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16 19 4l2 2L9 22l-6-6Z"/><path d="m6 13 5 5M9 10l5 5"/></svg></span>
+          <div class="tool-body">
+            <h3>屏幕标尺</h3>
+            <p>拖一条线就能量像素宽度、长度与角度，对齐稿和切图时顺手用。</p>
+          </div>
+        </article>
+        <article class="tool-card reveal d2">
+          <span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M12 7v6M9 10l3 3 3-3M9 17h6"/></svg></span>
+          <div class="tool-body">
+            <h3>滚动长截图</h3>
+            <p>自动滚动窗口并拼接成长图，聊天记录、网页、文档一次截完整。</p>
+          </div>
+        </article>
+        <article class="tool-card reveal">
+          <span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V5h3M17 5h3v3M20 16v3h-3M7 19H4v-3"/><path d="M8 12h8M10 9h4M10 15h4"/></svg></span>
+          <div class="tool-body">
+            <h3>图片转文字</h3>
+            <p>基于 Windows 本地 OCR 识别，中文英文都能读，结果可复制保存。</p>
+          </div>
+        </article>
+        <article class="tool-card reveal d1">
+          <span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17.5 9 12l3.5 3.5L17 9l3 3"/><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8" cy="8.5" r="1.2"/></svg></span>
+          <div class="tool-body">
+            <h3>图片美化</h3>
+            <p>渐变背景、圆角、阴影与文字水印，截图直接变成可发布的配图。</p>
+          </div>
+        </article>
+        <article class="tool-card reveal d2">
+          <span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3V9Z"/></svg></span>
+          <div class="tool-body">
+            <h3>视频工坊</h3>
+            <p>压缩、转 GIF、裁剪片段、提取音频，录完的视频就地处理。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 关于 ===== -->
+  <section class="section about-section" id="about">
+    <div class="container about-grid">
+      <div class="feature-copy reveal">
+        <span class="section-tag">关于 · ABOUT</span>
+        <h2>轻量、离线，长期可用的<br class="br-wide">桌面工具</h2>
+        <p>ScreenStudio 用 Qt 构建，安装包不大，功能都落在本机。没有账号体系，也没有云端空间，截图和录像只会写进你选择的目录。</p>
+
+        <div class="info-card">
+          <div class="info-row"><span class="k">软件版本</span><span class="v">v1.2</span></div>
+          <div class="info-row"><span class="k">编译日期</span><span class="v">2026-12-02</span></div>
+          <div class="info-row"><span class="k">开发平台</span><span class="v">Qt 5.11.3 · MinGW 5.30</span></div>
+          <div class="info-row"><span class="k">运行环境</span><span class="v">Windows 10 / 11</span></div>
+          <div class="info-row"><span class="k">项目作者</span><span class="v">王瑞</span></div>
+          <div class="info-row">
+            <span class="k">授权方式</span>
+            <span class="v"><span class="free-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>永久免费</span></span></span>
+          </div>
+          <div class="info-row"><span class="k">项目官网</span><span class="v"><a href="https://screen.lyshark.com" target="_blank" rel="noopener">screen.lyshark.com</a></span></div>
+          <div class="info-row"><span class="k">开源地址</span><span class="v"><a href="https://github.com/lyshark/ScreenStudio" target="_blank" rel="noopener">github.com/lyshark/ScreenStudio</a></span></div>
+        </div>
+      </div>
+
+      <div class="about-shot reveal d1">
+        <div class="shot-frame">
+          <img src="assets/about.png" alt="ScreenStudio 设置页关于信息真实截图，包含软件版本、编译日期、项目作者与授权方式：永久免费" width="2560" height="1528" loading="lazy" decoding="async">
+        </div>
+        <p class="shot-cap"><span><span class="live" aria-hidden="true"></span>真实界面截图 · 关于</span><span class="zoom-hint">点击放大</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 常见问题 ===== -->
+  <section class="section faq-section" id="faq">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="section-tag">常见问题 · FAQ</span>
+        <h2>关于免费截图录屏，你可能还想知道</h2>
+        <p>整理了授权、系统兼容、隐私与录制格式四个最常见的问题。</p>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item reveal" open>
+          <summary>
+            <span>ScreenStudio 真的永久免费吗？</span>
+            <span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+          </summary>
+          <div class="faq-answer"><p>是。当前版本 v1.2 在“关于”页标注“授权方式：永久免费”，没有订阅、内购或登录要求。</p></div>
+        </details>
+
+        <details class="faq-item reveal">
+          <summary>
+            <span>支持哪些 Windows 版本？</span>
+            <span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+          </summary>
+          <div class="faq-answer"><p>支持 Windows 10 和 Windows 11；程序为 32 位，可在 64 位系统上正常运行。</p></div>
+        </details>
+
+        <details class="faq-item reveal">
+          <summary>
+            <span>截图和录屏会上传到云端吗？</span>
+            <span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+          </summary>
+          <div class="faq-answer"><p>不会。截图、录屏、OCR 与图片处理都在本机完成，文件只写入你设置的输出目录，不经过服务器。</p></div>
+        </details>
+
+        <details class="faq-item reveal">
+          <summary>
+            <span>录屏支持哪些录制目标和格式？</span>
+            <span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+          </summary>
+          <div class="faq-answer"><p>支持全屏、指定区域、指定窗口三种目标，可导出 MP4、AVI、GIF 和独立 EXE 视频，声音可选麦克风、系统声音或混录。</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 底部 CTA ===== -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-card reveal">
+        <div class="cta-copy">
+          <span class="section-tag">GET STARTED</span>
+          <h2>把截图与录屏，留在自己的电脑里</h2>
+          <p>永久免费，无需注册。下载即用，版本更新与历史记录一并保留。</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="https://github.com/lyshark/ScreenStudio/releases" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5v10.5"/><path d="m7.5 10 4.5 4.5 4.5-4.5"/><path d="M4.5 19h15"/></svg>
+            <span>立即下载</span>
+          </a>
+          <span class="note">v1.2 · Windows 10 / 11 · 永久免费</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== 页脚 ===== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="返回顶部">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 8.5V5.5C4 4.67 4.67 4 5.5 4h3M15.5 4h3c.83 0 1.5.67 1.5 1.5v3M20 15.5v3c0 .83-.67 1.5-1.5 1.5h-3M8.5 20h-3C4.67 20 4 19.33 4 18.5v-3" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+              <circle cx="12" cy="12" r="3.1" stroke="#fff" stroke-width="1.8"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>ScreenStudio</strong>
+            <em>截录工坊</em>
+          </span>
+        </a>
+        <p>截图、录屏、标注与效率工具，全部在本机完成。轻量、离线、永久免费。</p>
+      </div>
+
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>产品</h4>
+          <a href="#workbench"><span>工作台</span></a>
+          <a href="#record"><span>屏幕录制</span></a>
+          <a href="#capture"><span>截图与标注</span></a>
+          <a href="#tools"><span>工具箱</span></a>
+        </div>
+        <div class="footer-col">
+          <h4>资源</h4>
+          <a href="https://github.com/lyshark/ScreenStudio/releases" target="_blank" rel="noopener"><span>立即下载</span></a>
+          <a href="https://screen.lyshark.com" target="_blank" rel="noopener"><span>项目官网</span></a>
+          <a href="#about"><span>版本信息</span></a>
+          <a href="#faq"><span>常见问题</span></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>ScreenStudio· 截图与录屏工坊 | 版权所有 © 2026 LYSHARK® RuiWang 保留所有权利</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== 回到顶部 ===== -->
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m6 11 6-6 6 6"/></svg>
+</button>
+
+<!-- ===== 放大预览 ===== -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="截图放大预览" aria-hidden="true">
+  <button class="lightbox-close" id="lightboxClose" type="button" aria-label="关闭预览">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+  </button>
+  <img id="lightboxImg" src="" alt="">
+  <span class="lightbox-cap" id="lightboxCap">真实界面截图</span>
+</div>
+
+<script src="app.js" defer></script>
+</body>
+</html>
